@@ -63,3 +63,8 @@ See [reproduction](docs/reproduction.md) for data, checkpoints and settings. The
 ## Acknowledgements
 
 PIVOT uses [OpenPI](https://github.com/Physical-Intelligence/openpi), [OpenVLA](https://github.com/openvla/openvla), [Open X-Embodiment](https://robotics-transformer-x.github.io/) and [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO).
+
+## License
+
+The PIVOT code is released under the [MIT License](LICENSE). Third-party data
+and models retain their original licenses; see [demo data](assets/README.md).
