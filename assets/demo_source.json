@@ -1,0 +1,39 @@
+{
+  "dataset": "berkeley_autolab_ur5",
+  "checkpoint": "pi05_base",
+  "layer": 13,
+  "reference": {
+    "cell_id": "cell_001",
+    "role": "reference",
+    "slot": "ref_01",
+    "episode_id": "f007a6c4a8291ed26d32",
+    "dataset": "berkeley_autolab_ur5",
+    "instruction": "pick up the blue cup and put it into the brown cup.",
+    "source_object": "robotics/berkeley_autolab_ur5/0.1.0/berkeley_autolab_ur5-train.tfrecord-00063-of-00412",
+    "source_generation": "1696268224431080",
+    "source_split": "train",
+    "source_record_index": 1,
+    "source_offset": 59299590,
+    "record_bytes": 82771837,
+    "payload_sha256": "c0311011da39dc48d5ec545a8f5b54c78588d93bf17e7a9299c321f5719bd4c6",
+    "primary_camera": "steps/observation/image",
+    "frame_count": 94
+  },
+  "query": {
+    "cell_id": "cell_001",
+    "role": "query",
+    "slot": "query_01",
+    "episode_id": "3d87051307c3057001db",
+    "dataset": "berkeley_autolab_ur5",
+    "instruction": "pick up the blue cup and put it into the brown cup.",
+    "source_object": "robotics/berkeley_autolab_ur5/0.1.0/berkeley_autolab_ur5-train.tfrecord-00077-of-00412",
+    "source_generation": "1696267912815055",
+    "source_split": "train",
+    "source_record_index": 1,
+    "source_offset": 81437738,
+    "record_bytes": 96165546,
+    "payload_sha256": "57ec1c9fe0963be23671409860ce0849106684de3c1a27c335f41f0fb65dda64",
+    "primary_camera": "steps/observation/image",
+    "frame_count": 114
+  }
+}

@@ -7,3 +7,5 @@ __pycache__/
 checkpoints/
 data/
 outputs/
+/demo_progress.png
+/demo_progress.csv
